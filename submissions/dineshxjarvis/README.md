@@ -25,7 +25,7 @@ ANCHOR is an evidence-gated AI research and paper-portfolio desk with four layer
 Python, FastAPI, LangGraph, React, Vite, scikit-learn, pandas, NumPy, SQLite, Docker, Google Cloud Run, yfinance. Platform: Web.
 
 ## My contribution
-WRITE DINESH'S OWN WORK HERE (at least 30 words, specific, in his own words)
+I built the reasoning core of ANCHOR. I set up the Bull, Bear, Macro and Quant agents in LangGraph and wrote the cross-examination step, then worked on the rule-based judge that throws out any claim it can't trace back to its cited passage. I also worked on the conformal abstention logic and the risk-capped paper portfolio, and on the frontend and deployment so the whole thing runs as a web app.
 
 ## What I learned
-WRITE DINESH'S OWN LEARNINGS HERE (2-4 sentences)
+Getting four agents to disagree usefully was easier than making the judge strict enough to catch weak claims. Letting the system abstain turned out to be better than forcing a prediction when the evidence was thin. Next, I'd test the portfolio caps on more real market data.
